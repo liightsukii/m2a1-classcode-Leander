@@ -1,29 +1,88 @@
-<!-- Module 2 - Activity 1 - Your Portfolio: Skeleton + Flexbox Layout
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title> My Portfolio </title>
+    <!-- Single-page portfolio layout -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
 
-  Build YOUR OWN single-page portfolio - the one you wireframed in Week 1.
-  Keep your wireframe open beside you; it is the blueprint. (No wireframe yet?
-  You may fall back to the Curbside Thai content for this activity.)
+<div class="container">
 
-  Layout only this week - no colours or fonts yet. Replace this comment with a
-  complete page.
+    <header>
+        <h1>Leander Esma</h1>
 
-  1. Start from a valid HTML5 skeleton (doctype, <html lang>, head with title +
-     UTF-8 charset, and a short HTML comment describing the page).
-  2. Create a file styles.css and LINK it from the head. From now on ALL styling
-     lives in the stylesheet - never a style="" attribute on an element.
-  3. Build the body with semantic sections from your wireframe: header (site
-     name + nav), a hero, an about section, a projects section, a contact area,
-     and a footer. Use header/nav/main/section/footer, not generic boxes.
-  4. In the nav, an unordered list of links (in-page links like href="#projects"
-     are fine for one page).
-  5. With Flexbox (in styles.css): make the nav list a horizontal row with the
-     bullets removed and a gap; lay the header out as a row with the site name
-     and nav at opposite ends, centred vertically; lay the hero out as a row
-     (text one side, image placeholder the other).
-  6. Give the page a max-width and centre it, with padding so content never
-     touches the screen edges.
+        <nav>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-  Research: linking a stylesheet, element vs class selectors, the box model,
-  max-width with auto margins, and Flexbox (flex container, justify/align, gap).
-  Style by CLASS, not IDs. Greyscale only. Delete this comment when it works.
--->
+    <main>
+
+        <section id="hero" class="hero">
+    <div class="hero-text">
+        <p class="intro">Cybersecurity Student</p>
+        <h2>Hi, I'm Leander Esma</h2>
+        <p>
+            Passionate about cybersecurity, ethical hacking, networking,
+            and modern web development.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#projects">View Projects</a>
+            <a href="#contact">Contact Me</a>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <span>Profile Image</span>
+    </div>
+</section>
+        <section id="about">
+    <h2>About Me</h2>
+
+    <div class="about-grid">
+
+        <article class="card">
+            <h3>Who I Am</h3>
+            <p>
+                I'm currently studying Cybersecurity and enjoy learning
+                ethical hacking, networking, and building responsive websites.
+            </p>
+        </article>
+
+        <article class="card">
+            <h3>Skills</h3>
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>Networking</li>
+                <li>Linux</li>
+            </ul>
+        </article>
+
+    </div>
+</section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Email: leanderesma48@gmail.com</p>
+            <p>Phone: 09471500172</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 John Doe. All rights reserved.</p>
+    </footer>
+
+</div>
+
+</body>
+</html>
